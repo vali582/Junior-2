@@ -1,3 +1,3 @@
 git add README.pdf
-git commit -m "Add rendered PDF of README"
+git commit -m "[Open README PDF](docs/README.pdf)"
 git push
