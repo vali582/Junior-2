@@ -1,0 +1,73 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dE:/logic s/labs/simulation/qsim
+vhard_block
+Z1 !s110 1792762685
+!i10b 1
+!s100 jCRjddZ>XFK@YR`IbfSf?3
+IaO@IKj0@Y[hj`7_d@kNhc1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z3 w1792762683
+Z4 8lab1fix.vo
+Z5 Flab1fix.vo
+L0 121
+Z6 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z7 !s108 1792762685.000000
+Z8 !s107 lab1fix.vo|
+Z9 !s90 -work|work|lab1fix.vo|
+!i113 1
+Z10 o-work work
+Z11 tCvgOpt 0
+vlab1fix
+R1
+!i10b 1
+!s100 ZXkKd^]oOXBmZJC9JO?lH0
+IeI9lbKe71S<T@EHJ]8Ylg0
+R2
+R0
+R3
+R4
+R5
+L0 31
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+R11
+vlab1fix_vlg_vec_tst
+R1
+!i10b 1
+!s100 BGo5o0c[<W`HcKzMF<N2d1
+IGe=TlWLcKeF6CnWPP1KGT1
+R2
+R0
+w1792762682
+8Waveform.vwf.vt
+FWaveform.vwf.vt
+L0 29
+R6
+r1
+!s85 0
+31
+R7
+!s107 Waveform.vwf.vt|
+!s90 -work|work|Waveform.vwf.vt|
+!i113 1
+R10
+R11
